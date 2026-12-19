@@ -1,0 +1,9 @@
+# Evita subir datasets pesados (>100 MB) para o GitHub
+*.csv
+
+# Cache Python e Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
